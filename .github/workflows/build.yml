@@ -23,10 +23,7 @@ jobs:
         with:
           gradle-version: '8.4'
 
-      - name: Unpack book pages
-        run: |
-          mkdir -p app/src/main/assets/pages
-          unzip -q -o pages.zip -d app/src/main/assets/pages
+      
           echo "Pages: $(ls app/src/main/assets/pages | wc -l)"
 
       - name: Build debug APK
